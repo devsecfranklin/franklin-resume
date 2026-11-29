@@ -1,7 +1,7 @@
 # Franklin Diaz
 
-**Lecturer — Information Systems | Principal Security Consultant**  
-University of Colorado Denver Business School · Palo Alto Networks  
+**Lecturer — Information Systems | Security Consultant**  
+University of CU Denver Business School  
 franklin.diaz@ucdenver.edu · [LinkedIn](https://linkedin.com/in/franklin-diaz) · [bitsmasher.net](https://bitsmasher.net) · [devsecfranklin GitHub](https://github.com/devsecfranklin)
 
 ---
@@ -19,63 +19,27 @@ Roosevelt University, Chicago, IL — 2002
 
 
 
-## CURRENT APPOINTMENT
-
-### Lecturer, Information Systems Discipline  
-*University of Colorado Denver Business School* · Denver, CO · Sep 2025–Present
-
-Teaches **ISMG 2050: Business Problem Solving Tools**, covering fundamental IT infrastructure, data management, and the role of information systems in modern business and technology.
-
 ---
 
 ## PROFESSIONAL EXPERIENCE
 
-### Principal Research Software Engineer (Security Engineer & Test Architect)  
-*Indiana University — Software Defined Networking Lab* · Bloomington, IN · Aug 2012–Jan 2014
+### Lecturer, Information Systems Discipline  
+*University of CU Denver Business School* · Denver, CO · Sep 2025–Present
 
-- Served as **Test Architect** for openflow network test efforts: designed test cases and directed testing strategies for Software Defined Networking infrastructure.
-- Developed web-based tools for the GENI/GEMINI research project.
-- Assisted as undergraduate networking instructor: led discussions, created and graded homework, and proctored examinations.
-- Researched high-capacity storage solutions and high-speed network connections.
+Teaches **ISMG 2050: Business Problem Solving Tools**, covering fundamental IT infrastructure, data management, and the role of information systems in modern business and technology.
 
-### Research and Development Engineer  
-*Nokia Siemens Networks* · Espoo, Finland & Arlington Heights, IL · Apr 2011–Jul 2012
+### Principal Security Consultant (Independent)
+*Remote* · Jan 2020 – Oct 2026
 
-- CDMA Cellular base station product development and systems integration.
+Led design and deployment of cloud-native security solutions for enterprise customers across multi-cloud environments (GCP, OCI, AWS, Azure). Architected scalable security infrastructure using Infrastructure as Code, served as trusted technical advisor to customer stakeholders, and collaborated with internal teams on post-incident remediation. Agile process facilitator.
 
-### Senior Software Engineer (Cellular Networks and Space Sector)  
-*Motorola Solutions* · Arlington Heights, IL · Jan 1998–Mar 2011
-
-- Worked with customer accounts teams including Sprint, ALLTEL, Lucent, Pelephone, NTT, and others on systems integration and testing.
-- Participated in CDMA base station development using C/C++.
-- Systems Integration and Test across multiple product feature teams.
-
-### Security Engineer (Detection & Response Engineering)  
+### Security Engineer (Detection & Response Engineering)
 *Salesforce* · Bellevue, WA (Remote) · Oct 2014–Jan 2020
 
 - Member of the Detection and Response Engineering team building large-scale security log collection solutions processing **over 1 billion security events per day**.
 - Designed and maintained data science pipelines in a FedRamp High GovCloud environment on AWS.
 - Built automation, CI/CD pipelines, and integrated testing frameworks for tools distributed across numerous Git repositories.
 - Developed large-scale packet capture solutions on internal enterprise IT networks.
-
-### Principal Security Consultant / Extended Expertise  
-*Palo Alto Networks* · Remote · Jan 2020–Present
-
-- Lead design and deployment of Palo Alto Networks security solutions for enterprise customers migrating to cloud environments, driving rapid security transformation across multi-cloud deployments (GCP, OCI, AWS, Azure).
-- Architect and deploy scalable security infrastructure using Infrastructure as Code (IaC), ensuring recovery environments adhere to Palo Alto Networks reference architectures and industry best practices.
-- Serve as trusted technical advisor to customer account teams and stakeholders, identifying critical policy and technology gaps that enabled security breaches and developing holistic remediation plans.
-- Collaborate with internal engagement leads and diverse customer contacts — from technical administrators to executive leadership — to communicate project status, mitigate risks, and ensure cohesive post-incident security posture.
-- Manage complex configuration and troubleshooting tasks in high-stakes environments, guiding customers through urgent security improvements.
-- Designate and guide Agile processes for engineering teams to accelerate delivery of secure, cloud-native infrastructure and mission-critical updates.
-
----
-
-## PRIOR TEACHING APPOINTMENT
-
-### Adjunct Faculty — Information Systems  
-*McHenry County College* · Crystal Lake, IL · 2006–2011
-
-Taught Information Systems courses including Linux OS fundamentals, Linux shell programming, Microsoft Office Suite, and Microsoft Windows operating systems.
 
 ---
 
