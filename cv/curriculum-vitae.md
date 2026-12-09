@@ -1,8 +1,8 @@
 # Franklin Diaz
 
 **Lecturer — Information Systems | Security Consultant**  
-University of CU Denver Business School  
-franklin.diaz@ucdenver.edu · [LinkedIn](https://linkedin.com/in/franklin-diaz) · [bitsmasher.net](https://bitsmasher.net) · [devsecfranklin GitHub](https://github.com/devsecfranklin)
+University of Colorado Denver Business School  
+franklin.diaz@ucdenver.edu · [Portfolio](https://franklin-portfolio.ai.studio/) · [LinkedIn](https://linkedin.com/in/franklin-diaz) · [bitsmasher.net](https://bitsmasher.net) · [devsecfranklin GitHub](https://github.com/devsecfranklin)
 
 ---
 
