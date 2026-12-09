@@ -40,3 +40,9 @@
 - **Action:** Serve as Faculty Lecturer teaching *ISMG 2050* at CU Denver Business School (building on prior teaching/test architecture at Indiana University's SDN Lab) and lead community security events (BSides Indy, BSidesLV, BruCON CTF).
 - **Result:** Strengthened cross-team communication, executive storytelling, and coaching skills—making complex architectures accessible to both technical and non-technical stakeholders.
 
+
+## 7. Player-Coach Leadership on Mixed-Skill & Constrained Teams (PANW & IU SDN Lab)
+- **Situation:** Enterprise security engagements and research testbeds frequently pair a small core engineering lead with non-coding domain specialists and part-time or matrixed contributors.
+- **Task:** Deliver reliable, auditable software systems without creating bottlenecks or overloading split-capacity teammates.
+- **Action:** Defined strict interface contracts and modular repository boundaries upfront, kept domain taxonomies and business rules in versioned Markdown/CSV tables owned by non-coding specialists, and led focused architecture/PR reviews to unblock contributors quickly.
+- **Result:** Enabled cross-functional teams to ship production-grade automation and test harnesses predictably while maintaining high code quality and clear ownership.
