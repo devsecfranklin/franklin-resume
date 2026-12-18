@@ -16,6 +16,15 @@ This repository is my living resume — built in LaTeX, version-controlled, and 
 | | |
 |---|---|
 | 📄 **Resume** | [Download PDF](resume/resume.pdf) |
+| 🧭 **Job Search Pipeline** | [Architecture & Scout Overview](https://www.bitsmasher.net/jobsearch/) |
+
+## Autonomous Job Search Pipeline
+
+This repository serves as the **upstream Ground Truth** for an autonomous 5-layer job discovery and application pipeline ([bitsmasher.net/jobsearch](https://www.bitsmasher.net/jobsearch/)):
+
+- **Anti-Hallucination Ground Truth:** Verified LaTeX source files in `resume/sections/` (`experience.tex`, `skills/skills.tex`, `education.tex`, `activities.tex`) anchor 5-pillar fit scoring (`evaluator.py`, `jetson_scorer.py`) and prevent claim drift.
+- **Deterministic Tailoring:** Role-specific resumes reuse these canonical `\input{}` sections under strict word-count and `pdfinfo` page-budget constraints.
+- **ATS Discovery & SSOT Tracking:** `job_scout.py` polls public ATS JSON APIs (Ashby, Greenhouse, Lever) and synchronizes application state through `applications.yaml`.
 
 ---
 
