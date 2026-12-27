@@ -29,7 +29,7 @@ jobs:
       - name: Setup Go Environment
         uses: actions/setup-go@v5
         with:
-          go-version: '1.24' # or 'stable' / '1.23' depending on go.mod directive
+          go-version: '1.27' # or 'stable' / '1.23' depending on go.mod directive
           check-latest: true
           cache: true
 
