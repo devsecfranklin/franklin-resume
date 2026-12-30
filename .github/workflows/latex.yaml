@@ -39,21 +39,21 @@ jobs:
           extra_system_packages: fontconfig
 
       - name: Upload Resume artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: resume-pdf
           path: resume/resume.pdf
           retention-days: 14
 
       - name: Upload CV artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cv-pdf
           path: cv/cv.pdf
           retention-days: 14
 
       - name: Upload Biography artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: biography-pdf
           path: biography/biography.pdf
